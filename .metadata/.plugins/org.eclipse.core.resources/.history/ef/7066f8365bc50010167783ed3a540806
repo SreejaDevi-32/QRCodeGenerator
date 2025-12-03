@@ -1,0 +1,5 @@
+package com.qrcode.zxing.service;
+
+public class QRCodeGeneratorService {
+
+}

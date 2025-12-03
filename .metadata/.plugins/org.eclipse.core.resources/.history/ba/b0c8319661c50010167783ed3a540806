@@ -1,0 +1,5 @@
+package com.qrcode.zxing.controller;
+
+public class QRCodeController {
+
+}

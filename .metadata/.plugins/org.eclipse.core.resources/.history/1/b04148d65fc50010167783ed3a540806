@@ -1,0 +1,13 @@
+package com.qrcode.zxing.service;
+
+public class QRCodeGeneratorService {
+	
+	private String outputLocation;
+	
+	private static final String charset = "UTF-8";
+	
+	private static final String strDateFormat = "yyyyMMddhhmmss";
+	
+	
+
+}
